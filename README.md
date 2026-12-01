@@ -6,6 +6,8 @@
 
 One word to replace Monday: **Onset**. A single-word entry for make.fun's "One Word for Monday" bounty — the program writes the word to `/output/entry.txt`.
 
+The output is exactly the 5 bytes `Onset` with no trailing newline (verified by running it). The program guards its own output: it refuses an entry that is empty or contains whitespace, and it reads `entry.txt` back after writing to confirm the bytes landed intact.
+
 ## Run it
 
 ```sh
